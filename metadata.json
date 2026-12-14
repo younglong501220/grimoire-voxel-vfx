@@ -1,6 +1,0 @@
-{
-  "name": "Grimoire Voxel VFX",
-  "description": "Dark-fantasy 3D procedural particle and custom shader wizard action prototype with voxel monsters and glowing pixel weapon loot.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
